@@ -362,23 +362,23 @@
       {
         "date": "2026-12-07",
         "n": 24,
-        "mae": 22.45,
+        "mae": 32.63,
         "naive_mae": 8.26,
-        "rmae": 2.72,
+        "rmae": 3.953,
         "cover80": 1.0
       },
       {
         "date": "2026-12-08",
         "n": 24,
-        "mae": 52.92,
+        "mae": 45.06,
         "naive_mae": 56.12,
-        "rmae": 0.943,
-        "cover80": 0.542
+        "rmae": 0.803,
+        "cover80": 0.667
       },
       {
         "date": "2026-12-09",
         "n": 24,
-        "mae": 59.02,
+        "mae": 50.08,
         "naive_mae": 40.21,
         "rmae": 1.468,
         "cover80": 0.667
@@ -790,248 +790,249 @@
       "hours": [
         {
           "hour": 0,
-          "pred": 414.7,
+          "pred": 424.8,
           "actual": 474.7
         },
         {
           "hour": 1,
-          "pred": 410.9,
+          "pred": 421.1,
           "actual": 479.9
         },
         {
           "hour": 2,
-          "pred": 409.8,
+          "pred": 414.8,
           "actual": 432.6
         },
         {
           "hour": 3,
-          "pred": 401.9,
+          "pred": 413.1,
           "actual": 420.8
         },
         {
           "hour": 4,
-          "pred": 401.8,
+          "pred": 408.8,
           "actual": 422.5
         },
         {
           "hour": 5,
-          "pred": 409.2,
+          "pred": 418.1,
           "actual": 456.8
         },
         {
           "hour": 6,
-          "pred": 420.5,
+          "pred": 434.6,
           "actual": 460.3
         },
         {
           "hour": 7,
-          "pred": 428.2,
+          "pred": 433.5,
           "actual": 515.9
         },
         {
           "hour": 8,
-          "pred": 442.2,
+          "pred": 455.1,
           "actual": 548.4
         },
         {
           "hour": 9,
-          "pred": 441.1,
+          "pred": 465.5,
           "actual": 523.3
         },
         {
           "hour": 10,
-          "pred": 465.1,
+          "pred": 469.5,
           "actual": 479.1
         },
         {
           "hour": 11,
-          "pred": 443.8,
+          "pred": 459.2,
           "actual": 493.9
         },
         {
           "hour": 12,
-          "pred": 478.8,
+          "pred": 481.6,
           "actual": 573.0
         },
         {
           "hour": 13,
-          "pred": 473.5,
+          "pred": 465.9,
           "actual": 502.1
         },
         {
           "hour": 14,
-          "pred": 485.3,
+          "pred": 469.1,
           "actual": 468.7
         },
         {
           "hour": 15,
-          "pred": 423.0,
+          "pred": 423.2,
           "actual": 474.4
         },
         {
           "hour": 16,
-          "pred": 418.1,
+          "pred": 413.2,
           "actual": 557.8
         },
         {
           "hour": 17,
-          "pred": 416.6,
+          "pred": 422.0,
           "actual": 601.6
         },
         {
           "hour": 18,
-          "pred": 402.9,
+          "pred": 417.7,
           "actual": 506.6
         },
         {
           "hour": 19,
-          "pred": 406.0,
+          "pred": 419.7,
           "actual": 473.7
         },
         {
           "hour": 20,
-          "pred": 405.9,
+          "pred": 412.1,
           "actual": 449.2
         },
         {
           "hour": 21,
-          "pred": 405.7,
+          "pred": 415.1,
           "actual": 434.7
         },
         {
           "hour": 22,
-          "pred": 406.0,
+          "pred": 422.6,
           "actual": 426.7
         },
         {
           "hour": 23,
-          "pred": 405.0,
+          "pred": 417.8,
           "actual": 422.6
         }
       ],
-      "mae": 59.0
+      "mae": 50.1,
+      "source": "live"
     },
     {
       "date": "2026-12-10",
       "hours": [
         {
           "hour": 0,
-          "pred": 430.8,
+          "pred": 429.7,
           "actual": 463.6
         },
         {
           "hour": 1,
-          "pred": 426.4,
+          "pred": 422.9,
           "actual": 515.8
         },
         {
           "hour": 2,
-          "pred": 409.6,
+          "pred": 419.1,
           "actual": 450.3
         },
         {
           "hour": 3,
-          "pred": 411.2,
+          "pred": 416.4,
           "actual": 428.1
         },
         {
           "hour": 4,
-          "pred": 410.4,
+          "pred": 419.0,
           "actual": 426.2
         },
         {
           "hour": 5,
-          "pred": 423.1,
+          "pred": 428.8,
           "actual": 471.5
         },
         {
           "hour": 6,
-          "pred": 429.8,
+          "pred": 431.4,
           "actual": 432.0
         },
         {
           "hour": 7,
-          "pred": 442.8,
+          "pred": 429.3,
           "actual": 481.3
         },
         {
           "hour": 8,
-          "pred": 459.7,
+          "pred": 452.1,
           "actual": 495.5
         },
         {
           "hour": 9,
-          "pred": 435.7,
+          "pred": 438.2,
           "actual": 543.0
         },
         {
           "hour": 10,
-          "pred": 419.8,
+          "pred": 412.2,
           "actual": 531.5
         },
         {
           "hour": 11,
-          "pred": 424.4,
+          "pred": 414.8,
           "actual": 478.3
         },
         {
           "hour": 12,
-          "pred": 456.7,
+          "pred": 418.9,
           "actual": 572.5
         },
         {
           "hour": 13,
-          "pred": 426.7,
+          "pred": 418.6,
           "actual": 484.4
         },
         {
           "hour": 14,
-          "pred": 416.3,
+          "pred": 421.8,
           "actual": 481.5
         },
         {
           "hour": 15,
-          "pred": 425.3,
+          "pred": 434.2,
           "actual": 486.1
         },
         {
           "hour": 16,
-          "pred": 474.8,
+          "pred": 465.3,
           "actual": 481.5
         },
         {
           "hour": 17,
-          "pred": 475.6,
+          "pred": 479.3,
           "actual": 502.0
         },
         {
           "hour": 18,
-          "pred": 441.5,
+          "pred": 417.7,
           "actual": 477.4
         },
         {
           "hour": 19,
-          "pred": 431.7,
+          "pred": 424.5,
           "actual": 472.4
         },
         {
           "hour": 20,
-          "pred": 425.6,
+          "pred": 429.1,
           "actual": 456.8
         },
         {
           "hour": 21,
-          "pred": 418.6,
+          "pred": 419.5,
           "actual": 434.4
         },
         {
           "hour": 22,
-          "pred": 415.9,
+          "pred": 419.9,
           "actual": 428.5
         },
         {
           "hour": 23,
-          "pred": 416.4,
+          "pred": 409.5,
           "actual": 429.9
         }
       ],
